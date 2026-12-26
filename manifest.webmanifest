@@ -1,0 +1,1 @@
+{"name": "Ring", "short_name": "Ring", "start_url": "./", "display": "standalone", "background_color": "#14301f", "theme_color": "#14301f", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
